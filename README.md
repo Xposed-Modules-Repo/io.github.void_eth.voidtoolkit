@@ -30,5 +30,6 @@ hooks take effect the next time it launches.
 - **SSL Unpinning**: defeat pinning across the common libraries
 - **Hide VPN**: keep an active VPN out of sight
 - **Hide Dev Options**: report developer mode and ADB as off
+- **PairIP Bypass**: defeat Google Play PairIP checks and its forced exits
 
 Source, build and all releases: https://github.com/void-eth/void
